@@ -54,3 +54,5 @@ button.main:hover{filter:brightness(1.12)}
 #hint.on{opacity:1}
 @media(max-width:560px){.hl span{display:none}.hr{gap:12px}#rSeals{gap:8px}.hl b{font-size:18px;max-width:110px}.han{font-size:58px}#hint{font-size:19px;bottom:10vh}.vi{font-size:20px}}
 @media(max-height:620px){.han{font-size:48px}.han.big{font-size:90px}h1{font-size:40px}.scr{padding:10px}}
+#stat{margin-top:14px;font-size:14px;line-height:1.5}#stat button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 4px}#stat button:focus-visible{outline:2px solid currentColor}
+@media(max-width:500px) and (max-height:740px){#title .big{font-size:88px}#title .how{margin-top:12px;font-size:15px}#stat{margin-top:6px}}

@@ -152,6 +152,7 @@ function finish(){
  $('rHan').textContent=s.verse;$('rHV').textContent=s.hv;$('rVi').textContent=s.vi;$('rNote').textContent=s.note;
  $('rSeals').innerHTML=S.map(x=>`<li><span class="seal han ${x[2]?'on':''}" aria-hidden="true">${x[0]}</span>${x[1]}${x[2]?'':'<br>Chưa đạt'}</li>`).join('');
  $('bNext').textContent=L.i<5?'Chặng tiếp theo':'Về lại nguồn';show('result');
+ Stat('level_end',{level_name:s.name,success:true,seals:S.filter(x=>x[2]).length,seconds:Math.round(G.time)});
 }
 function book(){
  G.mode='menu';
@@ -160,7 +161,7 @@ function book(){
  $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>{Snd.start();intro(+b.dataset.i)});show('book');
 }
 function title(){load(0,'title');$('bPlay').textContent=save.done?'Đi lại từ nguồn':save.open>1?'Đi tiếp':'Bắt đầu';show('title')}
-function begin(){Snd.start();G.mode='play';input.ptr=null;show(null)}
+function begin(){Snd.start();Stat('level_start',{level_name:G.L.st.name});G.mode='play';input.ptr=null;show(null)}
 function pause(){if(G.mode==='play'||G.mode==='sea'||G.mode==='dead'){G.prev=G.mode;G.mode='pause';input.ptr=null;input.keys={};show('pause')}}
 function resume(){G.mode=G.prev;input.ptr=null;show(null)}
 function sndLabel(){for(const b of['bSnd','bSnd2'])$(b).textContent=save.snd?'Tắt tiếng':'Bật tiếng'}

@@ -62,6 +62,12 @@ HTML, CSS và JavaScript thuần, không dùng thư viện. Hình và tiếng đ
 
 Phần chữ Hán theo bản Vương Bật. Âm Hán Việt và lời Việt do dự án tự soạn và **đang chờ hiệu đính**, chưa nên dùng để trích dẫn. Nếu thấy chỗ sai, xin [mở một issue](https://github.com/evilcoder13/daoduckinh/issues).
 
+## Đếm lượt chơi
+
+Trang web chính thức dùng Google Analytics (qua Google Tag Manager) để biết có bao nhiêu lượt ghé và người chơi hay dừng ở chặng nào. Google Analytics có đặt cookie. Muốn không bị đếm, bấm **Đừng đếm tôi** ở màn hình đầu.
+
+Bản chạy trên máy hoặc đặt ở địa chỉ khác không gửi gì cả. Phần này nằm trọn trong `stats.js`.
+
 ## Giấy phép
 
 - **Mã nguồn, hình và tiếng của game:** [MIT](LICENSE).
