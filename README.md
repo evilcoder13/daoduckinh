@@ -61,3 +61,9 @@ HTML, CSS và JavaScript thuần, không dùng thư viện. Hình và tiếng đ
 ## Về lời kinh
 
 Phần chữ Hán theo bản Vương Bật. Âm Hán Việt và lời Việt do dự án tự soạn và **đang chờ hiệu đính**, chưa nên dùng để trích dẫn. Nếu thấy chỗ sai, xin [mở một issue](https://github.com/evilcoder13/daoduckinh/issues).
+
+## Giấy phép
+
+- **Mã nguồn, hình và tiếng của game:** [MIT](LICENSE).
+- **Âm Hán Việt và lời Việt của kinh** (trong `levels.js`): [CC BY 4.0](LICENSE-CC-BY-4.0). Bạn được dùng lại và sửa đổi, miễn là ghi nguồn, dẫn link giấy phép và nói rõ nếu có sửa. Ví dụ: “Lời Việt: evilcoder13, dự án Dòng Đạo (https://github.com/evilcoder13/daoduckinh), CC BY 4.0”.
+- **Nguyên văn chữ Hán:** thuộc phạm vi công cộng.
